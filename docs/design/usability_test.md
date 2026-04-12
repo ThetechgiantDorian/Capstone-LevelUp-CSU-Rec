@@ -1,1 +1,12 @@
+Usability Test Script: Level Up CSUProject: Level Up Recreation Engagement Platform
+Goal: To evaluate the navigation, ease of scanning, and reward redemption flow for the MVP.
+1. Introduction (The Script)"Hi there! Thank you for helping us test Level Up. We are building an app to help CSU students track their gym activity and earn rewards.Important: We are testing the app, not you. There are no wrong answers. Please 'think out loud' as you move through the screens so we can understand what you are looking at. Do you have any questions before we begin?"
+2. 2. User Profile (Pre-Test Questions)"How often do you visit the CSU Recreation Center?""Do you currently use any fitness tracking apps (like Apple Health or Strava)?"
+3. 3. Scenarios & TasksGive the user one task at a time. Do not help them unless they are completely stuck.
+      Task 1: The "Check-In"Scenario: "You just arrived at the gym and want to start your workout at the Weight Room kiosk."Action: "Show me how you would log in and scan the QR code to start your session."Success Criteria: User successfully navigates from Login → Dashboard → Scanner. Aligns with User Story 1 & 2
+      Task 2: Checking ProgressScenario: "You've been working out for a while and want to see if you have earned enough points for a prize."Action: "Find your current point balance and tell me how many points you have."Success Criteria: User identifies the point display on the Dashboard or Profile. Aligns with User Story 4
+      Task 3: Claiming a RewardScenario: "You see that you have enough points for a 'CSU Fitness Shirt'. You want to claim it now."Action: "Navigate to the shop and show me how you would claim that specific shirt."Success Criteria: User navigates Dashboard → Rewards Shop → Item Detail → "Claim" button. Aligns with User Story 6 & 7
+      Task 4: Navigation/LeaderboardScenario: "You want to see how your points compare to other students at CSU."Action: "Find the leaderboard and tell me who is in 1st place."Success Criteria: User locates the Leaderboard via the navigation menu. Aligns with User Story 10
 
+4. 4. Post-Test Interview"On a scale of 1-5, how easy was it to find the 'Scan' button?""Was there anything on the screen that felt confusing or unnecessary?""Is there a feature you expected to see but didn't find?"
+5. 5. Observer Notes (For the Team)User #Task 1 (Scan)Task 2 (Points)Task 3 (Shop)Errors/Frustrations1Pass / FailPass / FailPass / Fail2Pass / FailPass / FailPass / Fail3Pass / FailPass / FailPass / Fail
